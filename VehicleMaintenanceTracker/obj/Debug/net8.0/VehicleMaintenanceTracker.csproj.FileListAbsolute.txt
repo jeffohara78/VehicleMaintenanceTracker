@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\bin\Debug\net8.0\VehicleMaintenanceTracker.exe
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\bin\Debug\net8.0\VehicleMaintenanceTracker.deps.json
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\bin\Debug\net8.0\VehicleMaintenanceTracker.runtimeconfig.json
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\bin\Debug\net8.0\VehicleMaintenanceTracker.dll
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\bin\Debug\net8.0\VehicleMaintenanceTracker.pdb
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.dll
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\refint\VehicleMaintenanceTracker.dll
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.pdb
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\VehicleMaintenanceTracker.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\VehicleMaintenanceTracker\VehicleMaintenanceTracker\obj\Debug\net8.0\ref\VehicleMaintenanceTracker.dll
